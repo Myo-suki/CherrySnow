@@ -23,3 +23,13 @@ Replace the `logo.jpg` file next to `index.html` with your own logo, keeping the
 4. Wait for publication. No build command is needed.
 
 The game also works by opening `index.html` directly in a browser.
+
+## Add it to your website
+
+Paste this where you want the game to appear:
+
+```html
+<iframe src="https://myo-suki.github.io/CherrySnow/" title="CherrySnow" width="100%" height="640" style="border:0;border-radius:16px" loading="lazy"></iframe>
+```
+
+Change `height` if you want a taller or shorter game area. On mobile it adapts to the screen width.
